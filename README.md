@@ -2,6 +2,8 @@
 A tool to find what processes have a certain string in memory.
 Originally made for Android, but works on Linux too.
 
+(needs root)
+
 ## Usage
 ```
 ./memhunter <target string>
